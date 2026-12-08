@@ -44,4 +44,4 @@ Each instruction is **12 bits** wide, starting with a **4-bit Opcode**.
 ```text
 ├── src/          # Verilog RTL modules (CPU, ALU, Memory, SerToPar)
 ├── tb/           # Testbench (CPU_TB_NF.v)
-└── docs/         # Project specification and architecture diagrams
+└── docs/         # Project specification and simulation waveforms
